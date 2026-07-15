@@ -1,0 +1,56 @@
+@use 'mixins' as *;
+
+.layout-topbar {
+    position: fixed;
+    height: 3.25rem;
+    z-index: 997;
+    left: 17rem;
+    top: 0;
+    right: 0;
+    width: auto;
+    padding: 0 1.25rem;
+    background-color: color-mix(in srgb, var(--surface-card) 92%, transparent);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--surface-border);
+    transition: left var(--layout-section-transition-duration);
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+
+    .layout-topbar-action {
+        display: inline-flex;
+        justify-content: center;
+        align-items: center;
+        border-radius: 0.65rem;
+        width: 2.25rem;
+        height: 2.25rem;
+        color: var(--text-color);
+        transition: background-color var(--element-transition-duration);
+        cursor: pointer;
+        border: none;
+        background: transparent;
+
+        &:hover {
+            background-color: var(--surface-hover);
+        }
+
+        &:focus-visible {
+            @include focused();
+        }
+
+        i {
+            font-size: 1.1rem;
+        }
+    }
+
+    .layout-menu-button {
+        margin-right: 0;
+    }
+}
+
+@media (max-width: 991px) {
+    .layout-topbar {
+        left: 0;
+        padding: 0 1rem;
+    }
+}

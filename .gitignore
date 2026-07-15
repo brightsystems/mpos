@@ -1,0 +1,73 @@
+## Visual Studio / Rider / VS Code
+.vs/
+.idea/
+*.user
+*.suo
+*.user*
+.vscode/*
+!.vscode/extensions.json
+
+## .NET build
+bin/
+obj/
+out/
+**/[Bb]in/
+**/[Oo]bj/
+*.dll
+*.pdb
+*.cache
+
+## User secrets / local overrides
+appsettings.*.local.json
+**/appsettings.Development.local.json
+web/src/environments/environment.ts
+.env
+.env.*
+!.env.example
+
+## OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+## EF / local DBs
+*.db
+*.db-shm
+*.db-wal
+
+## Node / Angular (web)
+web/node_modules/
+web/dist/
+web/.angular/
+web/.sass-cache/
+web/coverage/
+npm-debug.log*
+yarn-error.log*
+
+## Flutter (mobile)
+mobile/.dart_tool/
+mobile/.flutter-plugins
+mobile/.flutter-plugins-dependencies
+mobile/.packages
+mobile/build/
+mobile/**/build/
+mobile/.pub-cache/
+mobile/.pub/
+mobile/**/Generated.xcconfig
+mobile/**/flutter_export_environment.sh
+mobile/**/Flutter.podspec
+mobile/**/*.g.dart
+mobile/**/*.freezed.dart
+mobile/ios/Pods/
+mobile/ios/.symlinks/
+mobile/android/.gradle/
+mobile/android/local.properties
+mobile/android/**/build/
+mobile/android/app/debug/
+mobile/android/app/profile/
+mobile/android/app/release/
+
+## Logs / temp
+*.log
+*.tmp
+*~

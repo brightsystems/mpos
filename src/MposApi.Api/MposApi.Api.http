@@ -1,0 +1,6 @@
+@MposApi.Api_HostAddress = http://localhost:5150
+
+GET {{MposApi.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

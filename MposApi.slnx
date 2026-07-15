@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/MposApi.Api/MposApi.Api.csproj" />
+    <Project Path="src/MposApi.Application/MposApi.Application.csproj" />
+    <Project Path="src/MposApi.Contracts/MposApi.Contracts.csproj" />
+    <Project Path="src/MposApi.Domain/MposApi.Domain.csproj" />
+    <Project Path="src/MposApi.Infrastructure/MposApi.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/MposApi.Tests/MposApi.Tests.csproj" />
+  </Folder>
+</Solution>
